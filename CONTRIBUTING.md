@@ -11,7 +11,7 @@ This guide covers every `canikwe` repo that doesn't have its own `CONTRIBUTING.m
 
 Never push to `staging` or `main` directly. Every change goes through a PR, and CI has to pass before it can merge.
 
-A repo without a `staging` branch hasn't moved to this flow yet. Open your PRs into `main` there.
+> **Repos without a `staging` branch** haven't moved to this flow yet. In those, read `main` wherever this guide says `staging`, and skip **Releasing**: merging into `main` is the release.
 
 ## Making a change
 
