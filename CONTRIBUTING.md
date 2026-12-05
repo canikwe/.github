@@ -6,8 +6,8 @@ This guide covers every `canikwe` repo that doesn't have its own `CONTRIBUTING.m
 
 | Branch | Role |
 |---|---|
-| `staging` | Default branch. All changes merge here first. Nothing deploys from it. |
-| `main` | Production. Deploys run from it. |
+| `staging` | Default branch. All changes merge here first. Deploys to the staging environment. |
+| `main` | Production. Deploys to the production environment. |
 
 Never push to `staging` or `main` directly. Every change goes through a PR, and CI has to pass before it can merge.
 
